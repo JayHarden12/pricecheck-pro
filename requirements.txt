@@ -2,3 +2,4 @@ streamlit>=1.38
 sqlalchemy>=2.0
 pydantic>=2.7
 bcrypt>=4.1
+passlib>=1.7.4
